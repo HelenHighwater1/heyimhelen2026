@@ -11,6 +11,15 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "Patient Companion",
+    description:
+      "I wanted to practice RAG, and there's no harder test for accuracy than medical docs. Demo app that walks patients through dense medical documents in kind, plain language, then answers questions only from a vetted ALS knowledge base, with every claim checked against its source. The RAG pipeline I promised, finally here!",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "Anthropic Claude API", "OpenAI Embeddings", "Vercel"],
+    github: "https://github.com/HelenHighwater1/patient-companion",
+    liveDemo: "https://patient-companion-teal.vercel.app/",
+    image: "/assets/projects/patient-companion.png",
+  },
+  {
     name: "Inn-to-Inn Planner",
     description:
       "My other half and I are doing inn-to-inn trekking in the Scottish Highlands next year, just a little tool to help us plan it. Distillery layer included ;) ",
